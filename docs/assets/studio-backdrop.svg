@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="light" cx=".57" cy=".13" r=".86">
+      <stop stop-color="#b3b8be"/>
+      <stop offset=".25" stop-color="#727982"/>
+      <stop offset=".57" stop-color="#373d45"/>
+      <stop offset="1" stop-color="#1b2027"/>
+    </radialGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#e3e7eb" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e3e7eb" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette">
+      <stop offset=".45" stop-color="#11161c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#11161c" stop-opacity=".56"/>
+    </radialGradient>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".55" fill="#e5e9ee" opacity=".13"/>
+      <circle cx="4" cy="3" r=".45" fill="#10151b" opacity=".22"/>
+    </pattern>
+  </defs>
+  <path fill="url(#light)" d="M0 0h800v760H0z"/>
+  <path d="M490 0h105L790 600H105z" fill="url(#beam)" opacity=".65"/>
+  <g fill="none" stroke="#dce1e7" stroke-width="1" opacity=".18">
+    <ellipse cx="400" cy="310" rx="345" ry="355"/>
+    <ellipse cx="400" cy="310" rx="375" ry="385"/>
+    <path d="M0 620h800M0 650h800M0 690h800M0 735h800M400 585L0 760M400 585L140 760M400 585L270 760M400 585L530 760M400 585L660 760M400 585L800 760"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h800v760H0z"/>
+  <path fill="url(#vignette)" d="M0 0h800v760H0z"/>
+</svg>
